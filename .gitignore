@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.env
+backend/.venv*/
+backend/tmp*/
+backend/.pytest_cache/
+backend/.coverage
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/*.db
+backend/*.sqlite
+
+# Temporary test files
+pytest-cache-files-*/
+
+# Local environment
+.env.local

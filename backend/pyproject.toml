@@ -1,0 +1,10 @@
+[project]
+name = "stillform-api"
+version = "0.1.0"
+description = "FastAPI backend foundation for the Stillform menswear store"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
